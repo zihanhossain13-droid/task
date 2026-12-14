@@ -1,0 +1,1 @@
+f=_=>{s=`f=${f};f()//`;console.log(s+[...s].reverse().join``)};f()//};)``nioj.)(esrever.]s...[+s(gol.elosnoc;`//)(f;}${f}=f`=s{>=_=f
